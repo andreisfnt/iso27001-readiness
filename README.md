@@ -41,4 +41,4 @@ These templates are based on ISO 27001:2022.
 
 ---
 
-Maintained by [Andrei Pasca](https://github.com/andreisfnt)
+Maintained by [Andrei Pasca](https://github.com/andreisfnt) &nbsp;·&nbsp; [pascaadvisory.nl](https://pascaadvisory.nl)
